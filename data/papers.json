@@ -5408,5 +5408,926 @@
     "reviewed_at": null,
     "retrieved_at": "2026-12-07T09:32:47Z",
     "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43172302",
+    "pmid": "43172302",
+    "doi": "10.1097/MD.0000000000051971",
+    "title": "Hypertensive choroidopathy and ocular manifestations: A systematic review of case reports on clinical presentation, imaging, pathophysiology, and management.",
+    "journal": "Medicine",
+    "pub_date": "2026 Dec 11",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172302/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43170632",
+    "pmid": "43170632",
+    "doi": "10.7417/CT.2027.1546",
+    "title": "From placental dysfunction to multiorgan injury in preterm infants: integrating clinical, microbiological, biochemical, and imaging biomarkers of neurologic, pulmonary, and retinal outcomes: a systematic review and meta-analysis.",
+    "journal": "La Clinica terapeutica",
+    "pub_date": "2027",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "retina",
+      "paediatric"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170632/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43170290",
+    "pmid": "43170290",
+    "doi": "10.1002/ovs2.70121",
+    "title": "Placebo and nocebo effects on ocular physiology, sustained attention, and subjective appraisal.",
+    "journal": "Optometry and vision science : official publication of the American Academy of Optometry",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "general"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170290/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43158934",
+    "pmid": "43158934",
+    "doi": "10.1007/s10792-026-04366-3",
+    "title": "Efficacy of topical cyclosporine a in managing post-SMILE dry eye: a prospective randomized comparative study.",
+    "journal": "International ophthalmology",
+    "pub_date": "2026 Dec 9",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "cornea",
+      "cataract-refractive"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158934/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43158697",
+    "pmid": "43158697",
+    "doi": "10.3928/1081597X-20261012-03",
+    "title": "Halo Perception and Patient Satisfaction After Two Binocular Presbyopia-Correcting IOL Implantation Strategies: Asymmetric Aberration-Modulating EDOF Versus Bilateral Diffractive Trifocal IOL.",
+    "journal": "Journal of refractive surgery (Thorofare, N.J. : 1995)",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "cataract-refractive"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158697/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43158038",
+    "pmid": "43158038",
+    "doi": "10.1155/jdr/9621395",
+    "title": "Treatment Switching Strategies for Diabetic Macular Edema: A Systematic Review of Response Predictors and Outcomes After Faricimab or Dexamethasone Implants.",
+    "journal": "Journal of diabetes research",
+    "pub_date": "2026",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158038/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43156514",
+    "pmid": "43156514",
+    "doi": "10.3389/fendo.2026.1971095",
+    "title": "Effects and mechanisms of kaempferol in preclinical models of diabetic retinopathy: a systematic review and meta-analysis.",
+    "journal": "Frontiers in endocrinology",
+    "pub_date": "2026",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156514/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43152846",
+    "pmid": "43152846",
+    "doi": "10.1096/fj.202600386R",
+    "title": "A Novel Noninvasive DED-ATD Improves Dry Eye Symptoms and Restores Ocular Surface Homeostasis: A Clinical and Proteomic Study.",
+    "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+    "pub_date": "2026 Dec 15",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152846/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43151047",
+    "pmid": "43151047",
+    "doi": "10.3389/fneur.2026.1945058",
+    "title": "Multidimensional characteristics and knowledge mapping of traumatic optic neuropathy research: a multi-database bibliometric analysis.",
+    "journal": "Frontiers in neurology",
+    "pub_date": "2026",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "general"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151047/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43137564",
+    "pmid": "43137564",
+    "doi": "10.1002/14651858.CD016304.pub2",
+    "title": "Medical interventions for fungal keratitis.",
+    "journal": "The Cochrane database of systematic reviews",
+    "pub_date": "2026 Dec 4",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137564/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43067070",
+    "pmid": "43067070",
+    "doi": "10.1016/j.ebiom.2026.106552",
+    "title": "Uncovering the genetic architecture of optic nerve integrity estimates through genome-wide association study meta-analyses.",
+    "journal": "EBioMedicine",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "glaucoma",
+      "neuro"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43067070/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43038699",
+    "pmid": "43038699",
+    "doi": "10.1016/j.jpsychires.2026.11.022",
+    "title": "The effects of a single session of bilateral DLPFC tDCS on cue-induced craving and pupillary responses in women with methamphetamine addiction: A randomized controlled trial.",
+    "journal": "Journal of psychiatric research",
+    "pub_date": "2027 Jan",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "general"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43038699/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43017893",
+    "pmid": "43017893",
+    "doi": "10.3928/1081597X-20261002-04",
+    "title": "Scan Geometry Orientation Influences Early Visual Acuity After Low-Energy Keratorefractive Lenticule Extraction: A Randomized Contralateral-Eye Study.",
+    "journal": "Journal of refractive surgery (Thorofare, N.J. : 1995)",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "cataract-refractive"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43017893/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-43000553",
+    "pmid": "43000553",
+    "doi": "10.1007/s00405-026-10766-z",
+    "title": "Endoscopic management of intraorbital cavernous venous malformations: a systematic review of surgical corridors, compartment-based indications, and functional outcomes.",
+    "journal": "European archives of oto-rhino-laryngology : official journal of the European Federation of Oto-Rhino-Laryngological Societies (EUFOS) : affiliated with the German Society for Oto-Rhino-Laryngology - Head and Neck Surgery",
+    "pub_date": "2026 Nov",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "oculoplastics",
+      "oncology"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43000553/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42950985",
+    "pmid": "42950985",
+    "doi": "10.1016/j.jtos.2026.10.005",
+    "title": "Intrastromal voriconazole and amphotericin B for fungal keratitis: A systematic review and meta-analysis.",
+    "journal": "The ocular surface",
+    "pub_date": "2026 Oct",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42950985/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42946061",
+    "pmid": "42946061",
+    "doi": "10.1016/j.diabres.2026.113614",
+    "title": "Physical activity and diabetic retinopathy in individuals with diabetes: a systematic review and meta-analysis of observational studies.",
+    "journal": "Diabetes research and clinical practice",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42946061/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42946033",
+    "pmid": "42946033",
+    "doi": "10.1016/j.ajo.2026.10.023",
+    "title": "Autologous Anterior Lens Capsule as an Intrascleral Spacer in Deep Sclerectomy: A Randomized Clinical Trial.",
+    "journal": "American journal of ophthalmology",
+    "pub_date": "2027 Jan",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "glaucoma",
+      "cataract-refractive"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42946033/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42946032",
+    "pmid": "42946032",
+    "doi": "10.1016/j.ajo.2026.10.021",
+    "title": "Time Course of Resolution of Diabetic Macular Edema by Sustained Suppression of Vascular Endothelial Growth Factor-A With the Port Delivery Platform With Ranibizumab.",
+    "journal": "American journal of ophthalmology",
+    "pub_date": "2027 Jan",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42946032/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42914950",
+    "pmid": "42914950",
+    "doi": "10.1016/j.jfo.2026.105010",
+    "title": "Suprachoroidal triamcinolone acetonide for macular edema: A systematic review of efficacy and safety.",
+    "journal": "Journal francais d'ophtalmologie",
+    "pub_date": "2026 Nov",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42914950/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42896642",
+    "pmid": "42896642",
+    "doi": "10.1016/j.ajo.2026.10.007",
+    "title": "Risk Factors for Retinal Pigment Epithelium Tears in Patients With Neovascular Age-Related Macular Degeneration: A Systematic Review and Meta-Analysis.",
+    "journal": "American journal of ophthalmology",
+    "pub_date": "2027 Jan",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42896642/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42874533",
+    "pmid": "42874533",
+    "doi": "10.1016/j.pec.2026.110333",
+    "title": "Exploring doctor-patient communication in glaucoma care: A systematic review.",
+    "journal": "Patient education and counseling",
+    "pub_date": "2027 Jan",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "glaucoma"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42874533/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42868766",
+    "pmid": "42868766",
+    "doi": "10.1016/j.jtemb.2026.127967",
+    "title": "Heavy-metal exposure and ocular diseases: A systematic review integrating exposure biomarkers and mechanistic insights.",
+    "journal": "Journal of trace elements in medicine and biology : organ of the Society for Minerals and Trace Elements (GMS)",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "general"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42868766/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42863478",
+    "pmid": "42863478",
+    "doi": "10.1016/j.langlo.2026.104062",
+    "title": "Artificial intelligence-supported diabetic retinopathy screening in Tanzania: a randomised controlled trial.",
+    "journal": "The Lancet. Global health",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42863478/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42854198",
+    "pmid": "42854198",
+    "doi": "10.1097/IAE.0000000000005028",
+    "title": "POOLED DATA META-ANALYSIS OF PNEUMATIC VITREOLYSIS FOR TREATMENT OF VITREOMACULAR TRACTION SYNDROME WITH AND WITHOUT FULL-THICKNESS MACULAR HOLES.",
+    "journal": "Retina (Philadelphia, Pa.)",
+    "pub_date": "2027 Jan 1",
+    "publication_types": [
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42854198/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42849280",
+    "pmid": "42849280",
+    "doi": "10.1016/j.jfo.2026.105002",
+    "title": "Comparative efficacy of regenerative strategies versus traditional anti-inflammatory agents for moderate-to-severe dry eye disease: A systematic review and Bayesian network meta-analysis.",
+    "journal": "Journal francais d'ophtalmologie",
+    "pub_date": "2026 Nov",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42849280/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42829159",
+    "pmid": "42829159",
+    "doi": "10.1016/j.jtos.2026.10.001",
+    "title": "Efficacy and safety of 20% and 100% autologous serum eye drops in patients with severe dry eye disease: a prospective, blinded, randomized, crossover study.",
+    "journal": "The ocular surface",
+    "pub_date": "2026 Oct",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42829159/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42823522",
+    "pmid": "42823522",
+    "doi": "10.1038/s41433-026-04534-w",
+    "title": "Efficacy and safety of 0.01% atropine in Chinese children with nearwork-induced transient myopia: a randomised, double-blind, placebo-controlled trial.",
+    "journal": "Eye (London, England)",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "cataract-refractive"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42823522/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42806063",
+    "pmid": "42806063",
+    "doi": "10.1038/s41433-026-04902-6",
+    "title": "Bent ab interno needle goniotomy versus gonioscopy-assisted transluminal trabeculotomy in primary open angle glaucoma: a randomised clinical trial, 24-month outcomes.",
+    "journal": "Eye (London, England)",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "glaucoma"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42806063/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42785194",
+    "pmid": "42785194",
+    "doi": "10.1016/j.jfo.2026.104981",
+    "title": "[Fédération France Macula Practical Guidelines for the Use of Anti-VEGF Biosimilars].",
+    "journal": "Journal francais d'ophtalmologie",
+    "pub_date": "2026 Nov",
+    "publication_types": [
+      "practice_guideline"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42785194/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42778671",
+    "pmid": "42778671",
+    "doi": "10.1038/s41433-026-04885-4",
+    "title": "Unexplained vision loss following silicone oil removal: A systematic review and meta-analysis.",
+    "journal": "Eye (London, England)",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42778671/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42772430",
+    "pmid": "42772430",
+    "doi": "10.1016/j.ajo.2026.09.023",
+    "title": "Incidence of De Novo Glaucoma and Ocular Hypertension After DMEK Versus DSAEK: A Systematic Review and Meta-Analysis.",
+    "journal": "American journal of ophthalmology",
+    "pub_date": "2027 Jan",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "glaucoma",
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42772430/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42766451",
+    "pmid": "42766451",
+    "doi": "10.1097/ICO.0000000000004260",
+    "title": "Pediatric Corneal Neurotization for Neurotrophic Keratopathy: A Systematic Review.",
+    "journal": "Cornea",
+    "pub_date": "2027 Jan 1",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42766451/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42760461",
+    "pmid": "42760461",
+    "doi": "10.1007/s11606-026-10804-w",
+    "title": "The Association Between Visual Impairment and Delirium: A Systematic Review and Meta-Analysis.",
+    "journal": "Journal of general internal medicine",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "general"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42760461/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42679893",
+    "pmid": "42679893",
+    "doi": "10.1016/j.jtos.2026.08.007",
+    "title": "Global incidence of ocular surface squamous neoplasia and histopathologic subtypes: A systematic review and meta-analysis.",
+    "journal": "The ocular surface",
+    "pub_date": "2026 Oct",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "oncology",
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42679893/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42669551",
+    "pmid": "42669551",
+    "doi": "10.1111/ans.70934",
+    "title": "Ischaemic Optic Neuropathy After Cardiac Surgery: A Systematic Review and Meta-Analysis of Incidence and Risk Factors.",
+    "journal": "ANZ journal of surgery",
+    "pub_date": "2026 Nov",
+    "publication_types": [
+      "systematic_review",
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "neuro"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42669551/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42661261",
+    "pmid": "42661261",
+    "doi": "10.1002/ajmg.a.70252",
+    "title": "Yunis Varon Syndrome: Characteristic Limb Abnormalities and Refining of the Phenotype.",
+    "journal": "American journal of medical genetics. Part A",
+    "pub_date": "2027 Jan",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "general"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42661261/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42603175",
+    "pmid": "42603175",
+    "doi": "10.1007/s00417-026-07449-0",
+    "title": "Clinicopathological characteristics, diagnostic challenges, and systemic implications of metastatic tumors to the eyelid: a systematic review.",
+    "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "oncology",
+      "oculoplastics"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42603175/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42541561",
+    "pmid": "42541561",
+    "doi": "10.1007/s00417-026-07430-x",
+    "title": "Glucagon-like peptide-1 receptor agonists and diabetic retinopathy: a systematic review of diabetic retinopathy outcomes.",
+    "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "retina"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42541561/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42541559",
+    "pmid": "42541559",
+    "doi": "10.1007/s00417-026-07418-7",
+    "title": "Evaluating the rationale and outcomes of crosslinking corneal stromal lenticules: a systematic review with exploratory pooled analysis.",
+    "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "systematic_review"
+    ],
+    "subspecialty_ids": [
+      "cornea"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42541559/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42307761",
+    "pmid": "42307761",
+    "doi": "10.1007/s00417-026-07326-w",
+    "title": "Gene therapy in patients with choroideremia: a meta-analysis of clinical trials.",
+    "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "meta_analysis"
+    ],
+    "subspecialty_ids": [
+      "general"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42307761/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
+  },
+  {
+    "id": "pmid-42247155",
+    "pmid": "42247155",
+    "doi": "10.1007/s00417-026-07311-3",
+    "title": "Levofloxacin/ketorolac combination versus levofloxacin alone for topically treating moderate-severe acute bacterial conjunctivitis: a randomized controlled trial.",
+    "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+    "pub_date": "2026 Dec",
+    "publication_types": [
+      "randomized_controlled_trial"
+    ],
+    "subspecialty_ids": [
+      "general"
+    ],
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42247155/",
+    "open_access_licence": null,
+    "summary": null,
+    "summary_status": "none",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "retrieved_at": "2026-12-14T15:21:32Z",
+    "source_id": "pubmed"
   }
 ]
